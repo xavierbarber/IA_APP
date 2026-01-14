@@ -1,0 +1,5 @@
+{
+  "name": "Profesor Inteligente: Calificador de Exámenes",
+  "description": "Una herramienta avanzada para profesores que permite subir materiales de estudio, definir rúbricas y calificar automáticamente exámenes de alumnos (incluyendo código R y documentos) utilizando Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
